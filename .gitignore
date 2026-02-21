@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+publish/
+dist/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Packages
+*.nupkg
+
+# Test artifacts
+__devpen_test_*

@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>DevPen</RootNamespace>
+    <AssemblyName>DevPen</AssemblyName>
+    <Company>DevPen Software</Company>
+    <Product>DevPen - USB Drive Analyzer</Product>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>DevPen</AssemblyTitle>
+    <Description>Professional USB Drive Analyzer, Benchmark and Repair Tool</Description>
+    <Copyright>Copyright © 2026 DevPen Software</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
